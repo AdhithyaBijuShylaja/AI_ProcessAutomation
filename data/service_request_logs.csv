@@ -1,0 +1,11 @@
+case_id,activity,actor,department,event_type,timestamp,duration_minutes,risk_level
+SR-1001,Submit Request,Employee,HR,manual,2025-01-10 09:00:00,5,low
+SR-1001,Manual Review,HR Agent,HR,manual,2025-01-10 09:10:00,20,low
+SR-1001,Manager Approval,Manager,HR,approval,2025-01-10 10:00:00,45,medium
+SR-1001,Account Provisioning,System,IT,automated,2025-01-10 11:00:00,10,low
+SR-1001,Notify Employee,System,HR,automated,2025-01-10 11:15:00,2,low
+SR-1002,Submit Request,Employee,HR,manual,2025-01-11 09:05:00,4,low
+SR-1002,Manual Review,HR Agent,HR,manual,2025-01-11 09:15:00,18,low
+SR-1002,Manager Approval,Manager,HR,approval,2025-01-11 12:30:00,60,medium
+SR-1002,Account Provisioning,System,IT,automated,2025-01-11 13:45:00,12,low
+SR-1002,Notify Employee,System,HR,automated,2025-01-11 14:00:00,3,low

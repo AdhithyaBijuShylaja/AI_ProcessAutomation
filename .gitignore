@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+chroma_db/
+*.sqlite3
+*.bin
+*.mp3
+.DS_Store
